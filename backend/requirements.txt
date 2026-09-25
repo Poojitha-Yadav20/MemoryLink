@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+supabase
+python-dotenv
+pydantic
+httpx
+sentence-transformers
+python-multipart

@@ -1,0 +1,2481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#FFF8E7">
+  <title>MemoryLink — Your second brain</title>
+  <link rel="stylesheet" href="themePalette.css">
+</head>
+
+<body>
+
+  <!-- =========================================================
+       DECORATIVE BACKGROUND
+       ========================================================= -->
+
+  <div id="animatedBackground" class="animated-background" aria-hidden="true">
+    <span class="bg-orbit orbit-1"></span>
+    <span class="bg-orbit orbit-2"></span>
+    <span class="bg-orbit orbit-3"></span>
+
+    <span class="bg-spark spark-1">✦</span>
+    <span class="bg-spark spark-2">✧</span>
+    <span class="bg-spark spark-3">·</span>
+    <span class="bg-spark spark-4">✦</span>
+    <span class="bg-spark spark-5">·</span>
+
+    <span class="bg-blob blob-1"></span>
+    <span class="bg-blob blob-2"></span>
+  </div>
+
+
+  <!-- =========================================================
+       MAIN SHELL
+       ========================================================= -->
+
+  <div class="ml-shell">
+
+    <!-- =======================================================
+         HEADER
+         ======================================================= -->
+
+    <header class="ml-nav">
+
+      <div class="brand-lockup">
+        <div class="logo">
+          MemoryLink<span class="logo-dot">.</span>
+        </div>
+
+        <div class="brand-caption">
+          your second brain
+        </div>
+      </div>
+
+      <div class="nav-right">
+
+        <button
+          id="themeBtn"
+          class="nav-button theme-button"
+          type="button"
+          aria-haspopup="dialog"
+          aria-controls="themeModal"
+        >
+          <span class="button-spark">✦</span>
+          Themes
+        </button>
+
+        <span id="authStatus" class="nav-status">
+          Not signed in
+        </span>
+
+        <button
+          id="logoutBtn"
+          class="nav-button hidden"
+          type="button"
+        >
+          Log out
+        </button>
+
+      </div>
+
+    </header>
+
+
+    <!-- =======================================================
+         LANDING / LOGIN
+         TWO INDEPENDENT PANELS
+         ======================================================= -->
+
+    <section id="landingSection" class="landing">
+
+      <!-- =====================================================
+           LEFT PANEL
+           ===================================================== -->
+
+      <div class="landing-copy login-panel-scroll">
+
+        <div class="landing-inner">
+
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            PERSONAL MEMORY INTELLIGENCE
+          </div>
+
+          <h1 class="hero-title">
+            Describe it.
+            <br>
+            Let your
+            <em>second brain</em>
+            <br>
+            find it back.
+          </h1>
+
+          <p class="hero-sub">
+            Save the moments you remember once.
+            Find them again later in the language
+            you naturally use.
+          </p>
+
+
+          <!-- Funky brain illustration -->
+
+          <div class="hero-art" aria-hidden="true">
+
+            <div class="orbit-ring orbit-ring-a"></div>
+            <div class="orbit-ring orbit-ring-b"></div>
+            <div class="orbit-ring orbit-ring-c"></div>
+
+            <div class="memory-orbit-card card-a">
+              <span>sunset</span>
+              <b>✦</b>
+            </div>
+
+            <div class="memory-orbit-card card-b">
+              <span>Ravi</span>
+              <b>♡</b>
+            </div>
+
+            <div class="memory-orbit-card card-c">
+              <span>college</span>
+              <b>⌁</b>
+            </div>
+
+            <svg
+              class="hero-brain"
+              viewBox="0 0 500 330"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+
+              <path
+                d="M160 222
+                   C111 211 87 166 106 127
+                   C121 96 149 83 177 88
+                   C192 54 233 41 266 61
+                   C296 42 341 52 353 85
+                   C389 84 418 111 418 146
+                   C419 183 391 209 355 214
+                   C337 244 299 256 268 239
+                   C235 258 194 250 177 223
+                   C171 224 165 224 160 222Z"
+                fill="var(--illustration-main)"
+                stroke="var(--ink)"
+                stroke-width="8"
+              />
+
+              <path
+                d="M263 69
+                   C247 87 249 106 263 121
+                   C275 134 275 148 261 162
+                   C247 177 247 192 261 207
+                   C272 219 272 231 264 240"
+                stroke="var(--ink)"
+                stroke-width="7"
+                stroke-linecap="round"
+              />
+
+              <path
+                d="M180 92
+                   C198 105 201 119 192 134
+                   C184 147 186 159 198 170"
+                stroke="var(--ink)"
+                stroke-width="6"
+                stroke-linecap="round"
+              />
+
+              <path
+                d="M344 91
+                   C328 105 326 119 337 133
+                   C348 147 347 161 336 174"
+                stroke="var(--ink)"
+                stroke-width="6"
+                stroke-linecap="round"
+              />
+
+              <path
+                d="M151 150
+                   C169 141 184 143 195 155"
+                stroke="var(--ink)"
+                stroke-width="6"
+                stroke-linecap="round"
+              />
+
+              <path
+                d="M302 151
+                   C319 139 336 141 350 153"
+                stroke="var(--ink)"
+                stroke-width="6"
+                stroke-linecap="round"
+              />
+
+              <circle
+                cx="213"
+                cy="108"
+                r="7"
+                fill="var(--ink)"
+              />
+
+              <circle
+                cx="314"
+                cy="108"
+                r="7"
+                fill="var(--ink)"
+              />
+
+              <circle
+                cx="211"
+                cy="195"
+                r="6"
+                fill="var(--ink)"
+              />
+
+              <circle
+                cx="316"
+                cy="194"
+                r="6"
+                fill="var(--ink)"
+              />
+
+            </svg>
+
+            <div class="orbit-node node-a">+</div>
+            <div class="orbit-node node-b">✦</div>
+            <div class="orbit-node node-c">♡</div>
+
+          </div>
+
+
+          <!-- Three tiny concept cards -->
+
+          <div class="how-strip">
+
+            <article class="how-mini">
+
+              <div class="mini-art mini-capture">
+                <svg viewBox="0 0 80 80" fill="none">
+                  <path
+                    d="M20 49C20 32 36 20 51 25C62 29 67 42 62 53C58 62 48 65 36 63C25 62 20 57 20 49Z"
+                    fill="var(--illustration-main)"
+                    stroke="var(--ink)"
+                    stroke-width="5"
+                  />
+                  <path
+                    d="M31 35C39 27 49 27 56 33"
+                    stroke="var(--ink)"
+                    stroke-width="4"
+                    stroke-linecap="round"
+                  />
+                  <circle
+                    cx="56"
+                    cy="28"
+                    r="5"
+                    fill="var(--ink)"
+                  />
+                </svg>
+              </div>
+
+              <div>
+                <strong>1 · Capture</strong>
+                <span>Save a moment with the clues you remember.</span>
+              </div>
+
+            </article>
+
+
+            <article class="how-mini">
+
+              <div class="mini-art mini-search">
+                <svg viewBox="0 0 80 80" fill="none">
+                  <circle
+                    cx="34"
+                    cy="34"
+                    r="20"
+                    fill="var(--accent)"
+                    stroke="var(--ink)"
+                    stroke-width="5"
+                  />
+                  <path
+                    d="M49 49L65 65"
+                    stroke="var(--ink)"
+                    stroke-width="7"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M27 34H41M34 27V41"
+                    stroke="var(--ink)"
+                    stroke-width="4"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+
+              <div>
+                <strong>2 · Describe</strong>
+                <span>Ask naturally. You don't need exact words.</span>
+              </div>
+
+            </article>
+
+
+            <article class="how-mini">
+
+              <div class="mini-art mini-memory">
+                <svg viewBox="0 0 80 80" fill="none">
+                  <rect
+                    x="17"
+                    y="18"
+                    width="46"
+                    height="46"
+                    rx="9"
+                    fill="var(--accent)"
+                    stroke="var(--ink)"
+                    stroke-width="5"
+                  />
+
+                  <path
+                    d="M28 49V34L40 26L52 34V49"
+                    fill="var(--illustration-main)"
+                    stroke="var(--ink)"
+                    stroke-width="4"
+                  />
+
+                  <path
+                    d="M35 49V39H45V49"
+                    stroke="var(--ink)"
+                    stroke-width="4"
+                  />
+                </svg>
+              </div>
+
+              <div>
+                <strong>3 · Retrieve</strong>
+                <span>Your memories come back as a visual trail.</span>
+              </div>
+
+            </article>
+
+          </div>
+
+
+          <section class="how-it-works">
+
+            <div class="section-kicker">
+              A tiny idea
+            </div>
+
+            <h2>
+              How it works
+            </h2>
+
+            <p>
+              Capture first. Remember naturally later.
+            </p>
+
+          </section>
+
+        </div>
+
+      </div>
+
+
+      <!-- =====================================================
+           RIGHT LOGIN PANEL
+           ===================================================== -->
+
+      <div class="auth-panel login-panel-scroll">
+
+        <div class="auth-panel-inner">
+
+          <div class="auth-card">
+
+            <!-- Brain / memory illustration -->
+
+            <div
+              class="auth-brain-art"
+              aria-hidden="true"
+            >
+
+              <svg
+                viewBox="0 0 220 160"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+
+                <path
+                  d="M74 122
+                     C48 117 35 95 42 75
+                     C48 58 61 51 76 52
+                     C82 31 104 23 121 34
+                     C139 23 162 31 166 51
+                     C184 51 198 65 197 81
+                     C197 100 182 113 164 114
+                     C153 130 132 134 118 125
+                     C101 135 82 133 74 122Z"
+                  fill="var(--illustration-main)"
+                  stroke="var(--ink)"
+                  stroke-width="5"
+                />
+
+                <path
+                  d="M121 37C111 51 111 62 120 72C128 81 128 91 120 101C112 111 113 120 119 126"
+                  stroke="var(--ink)"
+                  stroke-width="4"
+                  stroke-linecap="round"
+                />
+
+                <path
+                  d="M80 55C91 63 92 72 86 82C81 90 83 99 91 106"
+                  stroke="var(--ink)"
+                  stroke-width="4"
+                  stroke-linecap="round"
+                />
+
+                <path
+                  d="M157 53C146 62 145 72 151 81C158 90 157 99 149 107"
+                  stroke="var(--ink)"
+                  stroke-width="4"
+                  stroke-linecap="round"
+                />
+
+                <circle
+                  cx="98"
+                  cy="63"
+                  r="4"
+                  fill="var(--ink)"
+                />
+
+                <circle
+                  cx="145"
+                  cy="63"
+                  r="4"
+                  fill="var(--ink)"
+                />
+
+                <circle
+                  cx="99"
+                  cy="103"
+                  r="4"
+                  fill="var(--ink)"
+                />
+
+                <circle
+                  cx="145"
+                  cy="103"
+                  r="4"
+                  fill="var(--ink)"
+                />
+
+              </svg>
+
+              <span class="brain-spark spark-left">✦</span>
+              <span class="brain-spark spark-right">✧</span>
+
+            </div>
+
+
+            <div class="auth-kicker">
+              YOUR MEMORY SPACE
+            </div>
+
+            <h2>
+              Welcome back.
+            </h2>
+
+            <p class="lead">
+              Your memories stay yours.
+              Sign in to capture or recall them.
+            </p>
+
+
+            <form id="authForm" novalidate>
+
+              <div class="field">
+
+                <label for="email">
+                  Email
+                </label>
+
+                <input
+                  id="email"
+                  class="ml-input"
+                  type="email"
+                  autocomplete="email"
+                  placeholder="you@example.com"
+                >
+
+              </div>
+
+
+              <div class="field">
+
+                <label for="password">
+                  Password
+                </label>
+
+                <input
+                  id="password"
+                  class="ml-input"
+                  type="password"
+                  autocomplete="current-password"
+                  placeholder="Your password"
+                >
+
+              </div>
+
+
+              <div class="auth-actions">
+
+                <button
+                  id="loginBtn"
+                  class="ml-btn"
+                  type="submit"
+                >
+                  Sign in
+                </button>
+
+                <button
+                  id="signupBtn"
+                  class="ml-btn secondary"
+                  type="button"
+                >
+                  Create account
+                </button>
+
+              </div>
+
+            </form>
+
+
+            <div
+              id="authMsg"
+              class="msg"
+              aria-live="polite"
+            ></div>
+
+
+            <div class="auth-note">
+
+              <span class="note-star">✦</span>
+
+              <div>
+                <strong>
+                  Remember differently.
+                </strong>
+
+                <span>
+                  Describe the feeling, the person,
+                  the place, or the tiny detail.
+                </span>
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =======================================================
+         APPLICATION
+         ======================================================= -->
+
+    <section
+      id="appSection"
+      class="app-shell hidden"
+    >
+
+      <!-- =====================================================
+           SIDEBAR
+           ===================================================== -->
+
+      <aside class="app-sidebar">
+
+        <div class="sidebar-brand">
+          <div class="logo">
+            MemoryLink<span class="logo-dot">.</span>
+          </div>
+
+          <span class="sidebar-caption">
+            your memory space
+          </span>
+        </div>
+
+
+        <div class="sidebar-intro">
+
+          <div class="small">
+            PERSONAL ARCHIVE
+          </div>
+
+          <h2>
+            Remember
+            <br>
+            without searching
+            <br>
+            like a machine.
+          </h2>
+
+          <p>
+            Capture a moment.
+            Come back to it naturally.
+          </p>
+
+        </div>
+
+
+        <nav class="sidebar-nav">
+
+          <button
+            class="tab-btn active"
+            type="button"
+            data-view="captureView"
+          >
+            <span class="tab-icon">✦</span>
+            Capture Memory
+          </button>
+
+          <button
+            class="tab-btn"
+            type="button"
+            data-view="recallView"
+          >
+            <span class="tab-icon">⌕</span>
+            Recall Memory
+          </button>
+
+          <button
+            id="adminTab"
+            class="tab-btn hidden"
+            type="button"
+            data-view="adminView"
+          >
+            <span class="tab-icon">◈</span>
+            Admin
+          </button>
+
+        </nav>
+
+
+        <div class="sidebar-bottom">
+
+          <div class="storage-box">
+
+            <div class="storage-head">
+
+              <span>
+                Memory space
+              </span>
+
+              <strong id="storagePercent">
+                —
+              </strong>
+
+            </div>
+
+            <div class="storage-track">
+              <div
+                id="storageFill"
+                class="storage-fill"
+              ></div>
+            </div>
+
+            <div
+              id="storageDetail"
+              class="storage-detail"
+            >
+              Your memory space will appear here.
+            </div>
+
+          </div>
+
+
+          <button
+            id="deleteAccountBtn"
+            class="delete-link"
+            type="button"
+          >
+            Delete account & all data
+          </button>
+
+        </div>
+
+      </aside>
+
+
+      <!-- =====================================================
+           MAIN
+           ===================================================== -->
+
+      <main class="app-main">
+
+        <div class="app-topbar">
+
+          <div>
+
+            <div class="topbar-kicker">
+              MEMORYLINK
+            </div>
+
+            <div
+              id="pageTitle"
+              class="page-title"
+            >
+              Capture a memory
+            </div>
+
+          </div>
+
+
+          <div class="user-chip">
+
+            <span class="dot"></span>
+
+            <span id="userEmail">
+              Signed in
+            </span>
+
+          </div>
+
+        </div>
+
+
+        <div class="workspace">
+
+
+          <!-- =================================================
+               CAPTURE
+               ================================================= -->
+
+          <section
+            id="captureView"
+            class="view active"
+          >
+
+            <div class="section-frame capture-frame">
+
+              <div class="section-accent accent-capture"></div>
+
+
+              <div class="capture-header">
+
+                <div>
+
+                  <div class="panel-kicker">
+                    ADD TO YOUR SECOND BRAIN
+                  </div>
+
+                  <h2 class="panel-title">
+                    Capture a memory
+                  </h2>
+
+                  <p class="panel-subtitle">
+                    Give your future self a few clues.
+                  </p>
+
+                </div>
+
+
+                <button
+                  id="captureHelpBtn"
+                  class="help-button"
+                  type="button"
+                  aria-label="Show capture help"
+                  aria-controls="captureHelp"
+                  aria-expanded="false"
+                >
+                  ?
+                </button>
+
+              </div>
+
+
+              <!-- Hidden help -->
+
+              <div
+                id="captureHelp"
+                class="help-popover hidden"
+              >
+
+                <div class="help-title">
+                  Build the memory, your way.
+                </div>
+
+                <p>
+                  Add the moment, people, place,
+                  mood, photos, voice or little details.
+                  Nothing has to be perfect.
+                </p>
+
+                <div class="help-pills">
+                  <span>Moment</span>
+                  <span>People</span>
+                  <span>Place</span>
+                  <span>Mood</span>
+                  <span>Photo</span>
+                  <span>Voice</span>
+                </div>
+
+              </div>
+
+
+              <!-- Funky capture illustration -->
+
+              <div
+                class="capture-hero-art"
+                aria-hidden="true"
+              >
+
+                <div class="capture-floating-note note-1">
+                  <span>that evening</span>
+                  <b>✦</b>
+                </div>
+
+                <div class="capture-floating-note note-2">
+                  <span>with friends</span>
+                  <b>♡</b>
+                </div>
+
+                <div class="capture-floating-note note-3">
+                  <span>at the beach</span>
+                  <b>⌖</b>
+                </div>
+
+                <svg
+                  viewBox="0 0 500 220"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+
+                  <path
+                    d="M119 156
+                       C90 144 79 112 95 87
+                       C110 63 140 60 162 73
+                       C180 44 220 36 247 56
+                       C275 35 318 47 327 78
+                       C359 78 382 100 382 127
+                       C382 158 358 178 328 179
+                       C310 201 276 207 250 191
+                       C224 208 187 200 172 178
+                       C151 184 128 175 119 156Z"
+                    fill="var(--illustration-main)"
+                    stroke="var(--ink)"
+                    stroke-width="7"
+                  />
+
+                  <path
+                    d="M247 55C229 74 231 94 245 109C258 122 258 139 245 152C233 165 234 181 246 192"
+                    stroke="var(--ink)"
+                    stroke-width="6"
+                    stroke-linecap="round"
+                  />
+
+                  <path
+                    d="M164 73C184 84 185 100 176 114C167 127 169 142 182 152"
+                    stroke="var(--ink)"
+                    stroke-width="6"
+                    stroke-linecap="round"
+                  />
+
+                  <path
+                    d="M328 79C307 89 305 105 315 118C325 132 324 146 311 157"
+                    stroke="var(--ink)"
+                    stroke-width="6"
+                    stroke-linecap="round"
+                  />
+
+                  <circle
+                    cx="208"
+                    cy="85"
+                    r="6"
+                    fill="var(--ink)"
+                  />
+
+                  <circle
+                    cx="289"
+                    cy="85"
+                    r="6"
+                    fill="var(--ink)"
+                  />
+
+                  <circle
+                    cx="208"
+                    cy="156"
+                    r="6"
+                    fill="var(--ink)"
+                  />
+
+                  <circle
+                    cx="289"
+                    cy="156"
+                    r="6"
+                    fill="var(--ink)"
+                  />
+
+                </svg>
+
+              </div>
+
+
+              <!-- FORM -->
+
+              <form
+                id="memoryForm"
+                class="memory-form"
+              >
+
+                <div class="form-grid">
+
+
+                  <div class="field form-full">
+
+                    <label for="memoryTitle">
+                      Memory title
+                    </label>
+
+                    <input
+                      id="memoryTitle"
+                      class="ml-input"
+                      type="text"
+                      maxlength="180"
+                      placeholder="Give this moment a name"
+                    >
+
+                  </div>
+
+
+                  <div class="field">
+
+                    <label for="date">
+                      Date
+                    </label>
+
+                    <input
+                      id="date"
+                      class="ml-input"
+                      type="date"
+                    >
+
+                  </div>
+
+
+                  <div class="field">
+
+                    <label for="timestamp">
+                      Timestamp
+                    </label>
+
+                    <input
+                      id="timestamp"
+                      class="ml-input"
+                      type="datetime-local"
+                    >
+
+                  </div>
+
+
+                  <div class="field">
+
+                    <label for="people">
+                      People
+                    </label>
+
+                    <input
+                      id="people"
+                      class="ml-input"
+                      type="text"
+                      placeholder="Ravi, Meera"
+                    >
+
+                  </div>
+
+
+                  <div class="field">
+
+                    <label for="locationContext">
+                      Location / context
+                    </label>
+
+                    <input
+                      id="locationContext"
+                      class="ml-input"
+                      type="text"
+                      placeholder="Beach, college, dinner..."
+                    >
+
+                  </div>
+
+
+                  <div class="field form-full">
+
+                    <label for="story">
+                      What happened
+                    </label>
+
+                    <textarea
+                      id="story"
+                      class="ml-input story-input"
+                      placeholder="Tell it like you would tell a friend..."
+                    ></textarea>
+
+                  </div>
+
+
+                  <!-- MOOD -->
+
+                  <div class="field form-full">
+
+                    <div class="field-label">
+                      Mood
+                    </div>
+
+                    <div
+                      id="moodTracker"
+                      class="mood-row"
+                      role="radiogroup"
+                      aria-label="Choose mood"
+                    >
+
+                      <button
+                        class="mood-option"
+                        type="button"
+                        data-value="happy"
+                      >
+                        <span>😊</span>
+                        <small>Happy</small>
+                      </button>
+
+                      <button
+                        class="mood-option"
+                        type="button"
+                        data-value="sad"
+                      >
+                        <span>😢</span>
+                        <small>Sad</small>
+                      </button>
+
+                      <button
+                        class="mood-option"
+                        type="button"
+                        data-value="angry"
+                      >
+                        <span>😡</span>
+                        <small>Angry</small>
+                      </button>
+
+                      <button
+                        class="mood-option"
+                        type="button"
+                        data-value="calm"
+                      >
+                        <span>😌</span>
+                        <small>Calm</small>
+                      </button>
+
+                      <button
+                        class="mood-option"
+                        type="button"
+                        data-value="excited"
+                      >
+                        <span>😍</span>
+                        <small>Excited</small>
+                      </button>
+
+                      <button
+                        class="mood-option"
+                        type="button"
+                        data-value="neutral"
+                      >
+                        <span>😐</span>
+                        <small>Neutral</small>
+                      </button>
+
+                      <button
+                        class="mood-option"
+                        type="button"
+                        data-value="anxious"
+                      >
+                        <span>😰</span>
+                        <small>Anxious</small>
+                      </button>
+
+                      <button
+                        class="mood-option"
+                        type="button"
+                        data-value="loved"
+                      >
+                        <span>❤️</span>
+                        <small>Loved</small>
+                      </button>
+
+                    </div>
+
+                    <input
+                      id="mood"
+                      type="hidden"
+                    >
+
+                  </div>
+
+
+                  <!-- KEYWORDS -->
+
+                  <div class="field form-full">
+
+                    <label for="keywords">
+                      Keywords
+                    </label>
+
+                    <input
+                      id="keywords"
+                      class="ml-input"
+                      type="text"
+                      placeholder="beach, sunset, argument"
+                    >
+
+                  </div>
+
+
+                </div>
+
+
+                <!-- =================================================
+                     MEDIA
+                     ================================================= -->
+
+                <section class="media-section">
+
+                  <div class="media-section-head">
+
+                    <div>
+                      <div class="media-icon">▧</div>
+
+                      <div>
+                        <h3>
+                          Photos
+                        </h3>
+
+                        <p>
+                          Add a visual clue to this memory.
+                        </p>
+                      </div>
+                    </div>
+
+                  </div>
+
+
+                  <div class="media-actions">
+
+                    <label
+                      class="ml-btn ghost"
+                      for="photo"
+                    >
+                      Add photo
+                    </label>
+
+                    <input
+                      id="photo"
+                      type="file"
+                      accept="image/*"
+                      class="visually-hidden"
+                    >
+
+                    <button
+                      id="cameraBtn"
+                      class="ml-btn ghost"
+                      type="button"
+                    >
+                      Use camera
+                    </button>
+
+                    <button
+                      id="replacePhotoBtn"
+                      class="ml-btn ghost"
+                      type="button"
+                    >
+                      Replace
+                    </button>
+
+                    <button
+                      id="deletePhotoBtn"
+                      class="ml-btn ghost"
+                      type="button"
+                      disabled
+                    >
+                      Delete
+                    </button>
+
+                  </div>
+
+
+                  <div
+                    id="photoGallery"
+                    class="photo-gallery"
+                  >
+
+                    <div class="media-empty">
+                      No photo attached yet.
+                    </div>
+
+                  </div>
+
+
+                  <div class="gallery-controls">
+
+                    <button
+                      id="prevPhotoBtn"
+                      class="icon-btn"
+                      type="button"
+                      disabled
+                    >
+                      ←
+                    </button>
+
+                    <span id="photoPosition">
+                      0 photos
+                    </span>
+
+                    <button
+                      id="nextPhotoBtn"
+                      class="icon-btn"
+                      type="button"
+                      disabled
+                    >
+                      →
+                    </button>
+
+                  </div>
+
+
+                  <button
+                    id="openPhotoViewerBtn"
+                    class="text-link"
+                    type="button"
+                    disabled
+                  >
+                    View full size
+                  </button>
+
+                </section>
+
+
+                <!-- VOICE -->
+
+                <section class="media-section">
+
+                  <div class="media-section-head">
+
+                    <div>
+                      <div class="media-icon">◉</div>
+
+                      <div>
+                        <h3>
+                          Voice
+                        </h3>
+
+                        <p>
+                          Attach or record the moment.
+                        </p>
+                      </div>
+                    </div>
+
+                  </div>
+
+
+                  <div class="media-actions">
+
+                    <label
+                      class="ml-btn ghost"
+                      for="voice"
+                    >
+                      Add voice
+                    </label>
+
+                    <input
+                      id="voice"
+                      type="file"
+                      accept="audio/*"
+                      class="visually-hidden"
+                    >
+
+                    <button
+                      id="recordVoiceBtn"
+                      class="ml-btn ghost"
+                      type="button"
+                    >
+                      Record
+                    </button>
+
+                    <button
+                      id="deleteVoiceBtn"
+                      class="ml-btn ghost"
+                      type="button"
+                      disabled
+                    >
+                      Delete
+                    </button>
+
+                  </div>
+
+
+                  <div class="voice-player-area">
+
+                    <div
+                      id="voiceEmpty"
+                      class="media-empty"
+                    >
+                      No voice note attached yet.
+                    </div>
+
+                    <audio
+                      id="voicePreview"
+                      class="voice-preview hidden"
+                      controls
+                    ></audio>
+
+                    <div class="voice-meta">
+
+                      <span id="recordingState"></span>
+
+                      <span id="voiceDuration">
+                        Duration —
+                      </span>
+
+                    </div>
+
+                  </div>
+
+
+                  <div class="voice-play-controls">
+
+                    <button
+                      id="playVoiceBtn"
+                      class="icon-btn"
+                      type="button"
+                      disabled
+                    >
+                      Play
+                    </button>
+
+                    <button
+                      id="pauseVoiceBtn"
+                      class="icon-btn"
+                      type="button"
+                      disabled
+                    >
+                      Pause
+                    </button>
+
+                  </div>
+
+                </section>
+
+
+                <!-- =================================================
+                     EMOJI / STICKER
+                     ================================================= -->
+
+                <section class="media-section">
+
+                  <div class="media-section-head">
+
+                    <div>
+                      <div class="media-icon">✦</div>
+
+                      <div>
+                        <h3>
+                          Little detail
+                        </h3>
+
+                        <p>
+                          Add a tiny visual signature.
+                        </p>
+                      </div>
+                    </div>
+
+                  </div>
+
+
+                  <div
+                    class="picker-tabs"
+                    role="tablist"
+                  >
+
+                    <button
+                      id="emojiTab"
+                      class="picker-tab active"
+                      type="button"
+                      role="tab"
+                      aria-selected="true"
+                    >
+                      😊 Emoji
+                    </button>
+
+                    <button
+                      id="stickerTab"
+                      class="picker-tab"
+                      type="button"
+                      role="tab"
+                      aria-selected="false"
+                    >
+                      ✦ Sticker
+                    </button>
+
+                  </div>
+
+
+                  <div
+                    id="emojiPicker"
+                    class="compact-picker"
+                  >
+                    😊 ❤️ ✨ 🌿 🌙 ☀️ 🫶 🎈 📍 😂 🥹 🌸 ⭐
+                  </div>
+
+
+                  <div
+                    id="stickerPicker"
+                    class="compact-picker hidden"
+                  >
+                    ✦ ☆ ♡ ◇ ○
+                  </div>
+
+
+                  <input
+                    id="selectedEmoji"
+                    type="hidden"
+                  >
+
+                  <input
+                    id="selectedSticker"
+                    type="hidden"
+                  >
+
+                </section>
+
+
+                <div class="save-row">
+
+                  <button
+                    id="saveMemoryBtn"
+                    class="ml-btn save-btn"
+                    type="submit"
+                  >
+                    Save memory
+                    <span>→</span>
+                  </button>
+
+                  <div
+                    id="entryMsg"
+                    class="msg"
+                    aria-live="polite"
+                  ></div>
+
+                </div>
+
+
+              </form>
+
+            </div>
+
+          </section>
+
+
+          <!-- =================================================
+               RECALL
+               ================================================= -->
+
+          <section
+            id="recallView"
+            class="view"
+          >
+
+            <div class="section-frame recall-frame">
+
+              <div class="section-accent accent-recall"></div>
+
+
+              <div class="recall-header">
+
+                <div>
+
+                  <div class="panel-kicker">
+                    YOUR MEMORY TRAIL
+                  </div>
+
+                  <h2 class="panel-title">
+                    What are you trying to remember?
+                  </h2>
+
+                  <p class="panel-subtitle">
+                    Describe it naturally.
+                  </p>
+
+                </div>
+
+
+                <div
+                  class="recall-art"
+                  aria-hidden="true"
+                >
+
+                  <svg
+                    viewBox="0 0 170 120"
+                    fill="none"
+                  >
+
+                    <circle
+                      cx="62"
+                      cy="54"
+                      r="34"
+                      fill="var(--illustration-main)"
+                      stroke="var(--ink)"
+                      stroke-width="5"
+                    />
+
+                    <path
+                      d="M87 79L125 105"
+                      stroke="var(--ink)"
+                      stroke-width="9"
+                      stroke-linecap="round"
+                    />
+
+                    <path
+                      d="M48 54H76M62 40V68"
+                      stroke="var(--ink)"
+                      stroke-width="5"
+                      stroke-linecap="round"
+                    />
+
+                    <circle
+                      cx="139"
+                      cy="30"
+                      r="10"
+                      fill="var(--accent)"
+                      stroke="var(--ink)"
+                      stroke-width="4"
+                    />
+
+                    <path
+                      d="M139 15V8M139 52V45M124 30H117M161 30H154"
+                      stroke="var(--ink)"
+                      stroke-width="3"
+                      stroke-linecap="round"
+                    />
+
+                  </svg>
+
+                </div>
+
+              </div>
+
+
+              <div class="search-bar">
+
+                <div class="search-input-wrap">
+
+                  <span class="search-icon">
+                    ⌕
+                  </span>
+
+                  <input
+                    id="query"
+                    class="ml-input"
+                    type="text"
+                    placeholder="that trip with Ravi where we watched the sunset..."
+                    autocomplete="off"
+                  >
+
+                </div>
+
+                <button
+                  id="searchBtn"
+                  class="ml-btn search-btn"
+                  type="button"
+                >
+                  Remember
+                  <span>→</span>
+                </button>
+
+              </div>
+
+
+              <div
+                id="searchResults"
+                class="search-results"
+              >
+
+                <div class="empty-state">
+
+                  <div class="empty-art">
+
+                    <svg
+                      viewBox="0 0 160 120"
+                      fill="none"
+                    >
+
+                      <path
+                        d="M34 75C26 54 41 32 63 31C83 30 95 43 97 59C119 55 136 68 135 87C134 104 120 112 101 111H59C43 111 34 99 34 75Z"
+                        fill="var(--surface)"
+                        stroke="var(--ink)"
+                        stroke-width="5"
+                      />
+
+                      <circle
+                        cx="63"
+                        cy="63"
+                        r="17"
+                        fill="var(--illustration-main)"
+                        stroke="var(--ink)"
+                        stroke-width="4"
+                      />
+
+                      <path
+                        d="M76 76L96 96"
+                        stroke="var(--ink)"
+                        stroke-width="6"
+                        stroke-linecap="round"
+                      />
+
+                      <path
+                        d="M57 63H69M63 57V69"
+                        stroke="var(--ink)"
+                        stroke-width="3"
+                        stroke-linecap="round"
+                      />
+
+                      <circle
+                        cx="117"
+                        cy="38"
+                        r="7"
+                        fill="var(--accent)"
+                        stroke="var(--ink)"
+                        stroke-width="3"
+                      />
+
+                    </svg>
+
+                  </div>
+
+                  <strong>
+                    Describe a memory.
+                  </strong>
+
+                  <span>
+                    Try a person, place, feeling,
+                    object, event or fragment of the story.
+                  </span>
+
+                </div>
+
+              </div>
+
+
+              <!-- Contextual result navigation -->
+
+              <div
+                id="resultNavigation"
+                class="result-navigation hidden"
+              >
+
+                <button
+                  id="prevResultBtn"
+                  class="result-nav-btn"
+                  type="button"
+                >
+                  ← Previous
+                </button>
+
+                <span id="resultCounter">
+                  0 / 0
+                </span>
+
+                <button
+                  id="nextResultBtn"
+                  class="result-nav-btn"
+                  type="button"
+                >
+                  Next →
+                </button>
+
+              </div>
+
+            </div>
+
+          </section>
+
+
+          <!-- =================================================
+               ADMIN
+               ================================================= -->
+
+          <section
+            id="adminView"
+            class="view"
+          >
+
+            <div class="section-frame">
+
+              <div class="panel-kicker">
+                RESTRICTED
+              </div>
+
+              <h2 class="panel-title">
+                System telemetry
+              </h2>
+
+              <button
+                id="adminRefreshBtn"
+                class="ml-btn secondary"
+                type="button"
+              >
+                Refresh
+              </button>
+
+              <div id="adminContent"></div>
+
+            </div>
+
+          </section>
+
+        </div>
+
+      </main>
+
+    </section>
+
+  </div>
+
+
+  <!-- =========================================================
+       CAMERA MODAL
+       ========================================================= -->
+
+  <div
+    id="cameraModal"
+    class="modal-backdrop hidden"
+    role="dialog"
+    aria-modal="true"
+  >
+
+    <div class="modal camera-modal">
+
+      <button
+        id="closeCameraBtn"
+        class="modal-close"
+        type="button"
+        aria-label="Close camera"
+      >
+        ×
+      </button>
+
+      <div class="modal-kicker">
+        CAMERA
+      </div>
+
+      <h3>
+        Capture the moment.
+      </h3>
+
+      <div class="camera-wrap">
+
+        <video
+          id="cameraVideo"
+          autoplay
+          playsinline
+        ></video>
+
+      </div>
+
+      <div class="modal-actions">
+
+        <button
+          id="cancelCameraBtn"
+          class="ml-btn secondary"
+          type="button"
+        >
+          Cancel
+        </button>
+
+        <button
+          id="takePhotoBtn"
+          class="ml-btn"
+          type="button"
+        >
+          Take photo
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- =========================================================
+       PHOTO VIEWER
+       ========================================================= -->
+
+  <div
+    id="photoViewerModal"
+    class="modal-backdrop hidden"
+    role="dialog"
+    aria-modal="true"
+  >
+
+    <div class="modal photo-viewer-modal">
+
+      <button
+        id="closePhotoViewerBtn"
+        class="modal-close"
+        type="button"
+        aria-label="Close photo viewer"
+      >
+        ×
+      </button>
+
+      <div class="modal-kicker">
+        MEMORY PHOTO
+      </div>
+
+      <div class="photo-viewer-stage">
+
+        <img
+          id="photoViewerImage"
+          src=""
+          alt="Full-size memory photo"
+        >
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- =========================================================
+       LINK MEMORY MODAL
+       ========================================================= -->
+
+  <div
+    id="linkModal"
+    class="modal-backdrop hidden"
+    role="dialog"
+    aria-modal="true"
+  >
+
+    <div class="modal link-modal">
+
+      <button
+        id="closeLinkBtn"
+        class="modal-close"
+        type="button"
+        aria-label="Close link memory"
+      >
+        ×
+      </button>
+
+
+      <div class="linked-art" aria-hidden="true">
+
+        <svg
+          viewBox="0 0 220 120"
+          fill="none"
+        >
+
+          <circle
+            cx="65"
+            cy="60"
+            r="28"
+            fill="var(--illustration-main)"
+            stroke="var(--ink)"
+            stroke-width="5"
+          />
+
+          <circle
+            cx="155"
+            cy="60"
+            r="28"
+            fill="var(--accent)"
+            stroke="var(--ink)"
+            stroke-width="5"
+          />
+
+          <path
+            d="M93 60H127"
+            stroke="var(--ink)"
+            stroke-width="5"
+            stroke-linecap="round"
+            stroke-dasharray="6 7"
+          />
+
+          <path
+            d="M57 60L65 68L77 52"
+            stroke="var(--ink)"
+            stroke-width="4"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+
+          <path
+            d="M147 60L155 68L167 52"
+            stroke="var(--ink)"
+            stroke-width="4"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+
+        </svg>
+
+      </div>
+
+
+      <div class="modal-kicker">
+        MEMORY LINK
+      </div>
+
+      <h3>
+        Connect this memory.
+      </h3>
+
+      <p>
+        Find another moment that belongs with this one.
+      </p>
+
+
+      <div class="field">
+
+        <label for="linkQuery">
+          Find another memory
+        </label>
+
+        <input
+          id="linkQuery"
+          class="ml-input"
+          type="text"
+          placeholder="same trip, another day, that conversation..."
+        >
+
+      </div>
+
+
+      <div
+        id="linkResults"
+        class="link-results"
+      ></div>
+
+
+      <div class="modal-actions">
+
+        <button
+          id="cancelLinkBtn"
+          class="ml-btn secondary"
+          type="button"
+        >
+          Close
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- =========================================================
+       EDIT MEMORY MODAL
+       ========================================================= -->
+
+  <div
+    id="memoryEditor"
+    class="modal-backdrop hidden"
+    role="dialog"
+    aria-modal="true"
+  >
+
+    <div class="modal editor-modal">
+
+      <div class="modal-head">
+
+        <div>
+
+          <div class="modal-kicker">
+            EDIT MEMORY
+          </div>
+
+          <h3>
+            Make the memory more complete.
+          </h3>
+
+        </div>
+
+        <button
+          id="closeMemoryEditorBtn"
+          class="modal-close inline-close"
+          type="button"
+          aria-label="Close editor"
+        >
+          ×
+        </button>
+
+      </div>
+
+
+      <div class="editor-scroll">
+
+        <div class="editor-grid">
+
+
+          <div class="field">
+
+            <label for="editMemoryTitle">
+              Title
+            </label>
+
+            <input
+              id="editMemoryTitle"
+              class="ml-input"
+              type="text"
+            >
+
+          </div>
+
+
+          <div class="field">
+
+            <label for="editTimestamp">
+              Timestamp
+            </label>
+
+            <input
+              id="editTimestamp"
+              class="ml-input"
+              type="datetime-local"
+            >
+
+          </div>
+
+
+          <div class="field form-full">
+
+            <label for="editContent">
+              Content
+            </label>
+
+            <textarea
+              id="editContent"
+              class="ml-input editor-textarea"
+            ></textarea>
+
+          </div>
+
+
+          <div class="field">
+
+            <label for="editMood">
+              Mood
+            </label>
+
+            <select
+              id="editMood"
+              class="ml-input"
+            >
+
+              <option value="">
+                Choose mood
+              </option>
+
+              <option value="happy">
+                😊 Happy
+              </option>
+
+              <option value="sad">
+                😢 Sad
+              </option>
+
+              <option value="angry">
+                😡 Angry
+              </option>
+
+              <option value="calm">
+                😌 Calm
+              </option>
+
+              <option value="excited">
+                😍 Excited
+              </option>
+
+              <option value="neutral">
+                😐 Neutral
+              </option>
+
+              <option value="anxious">
+                😰 Anxious
+              </option>
+
+              <option value="loved">
+                ❤️ Loved
+              </option>
+
+            </select>
+
+          </div>
+
+
+          <div class="field">
+
+            <label for="editPeople">
+              People
+            </label>
+
+            <input
+              id="editPeople"
+              class="ml-input"
+              type="text"
+            >
+
+          </div>
+
+
+          <div class="field form-full">
+
+            <label for="editContext">
+              Context / location
+            </label>
+
+            <input
+              id="editContext"
+              class="ml-input"
+              type="text"
+            >
+
+          </div>
+
+
+          <div class="field form-full">
+
+            <label for="editTags">
+              Tags
+            </label>
+
+            <input
+              id="editTags"
+              class="ml-input"
+              type="text"
+            >
+
+          </div>
+
+
+          <section class="editor-media form-full">
+
+            <div class="editor-section-head">
+              <h4>Photos</h4>
+              <span>Visual memories</span>
+            </div>
+
+            <div
+              id="editPhotoGallery"
+              class="photo-gallery"
+            ></div>
+
+            <div class="media-actions">
+
+              <button
+                id="editAddPhotoBtn"
+                class="ml-btn ghost"
+                type="button"
+              >
+                Add photo
+              </button>
+
+              <button
+                id="editReplacePhotoBtn"
+                class="ml-btn ghost"
+                type="button"
+              >
+                Replace
+              </button>
+
+              <button
+                id="editDeletePhotoBtn"
+                class="ml-btn ghost"
+                type="button"
+              >
+                Delete
+              </button>
+
+              <button
+                id="editReorderPhotoBtn"
+                class="ml-btn ghost"
+                type="button"
+              >
+                Reorder
+              </button>
+
+            </div>
+
+          </section>
+
+
+          <section class="editor-media form-full">
+
+            <div class="editor-section-head">
+              <h4>Voice</h4>
+              <span>Hear the memory again</span>
+            </div>
+
+            <div class="media-actions">
+
+              <button
+                id="editAddVoiceBtn"
+                class="ml-btn ghost"
+                type="button"
+              >
+                Add voice
+              </button>
+
+              <button
+                id="editReplaceVoiceBtn"
+                class="ml-btn ghost"
+                type="button"
+              >
+                Replace
+              </button>
+
+              <button
+                id="editDeleteVoiceBtn"
+                class="ml-btn ghost"
+                type="button"
+              >
+                Delete
+              </button>
+
+            </div>
+
+            <div id="editVoiceArea"></div>
+
+          </section>
+
+
+          <section class="editor-media form-full">
+
+            <div class="editor-section-head">
+              <h4>Little detail</h4>
+              <span>Emoji / sticker</span>
+            </div>
+
+            <div
+              id="editDecorationPicker"
+              class="compact-picker"
+            >
+              😊 ❤️ ✨ 🌿 🌙 ☆
+            </div>
+
+          </section>
+
+
+          <section class="editor-media form-full">
+
+            <div class="editor-section-head">
+              <h4>Linked memories</h4>
+              <span>Contextual connections</span>
+            </div>
+
+            <div
+              id="editLinkedMemories"
+              class="linked-memory-row"
+            ></div>
+
+            <button
+              id="editLinkMemoryBtn"
+              class="ml-btn ghost"
+              type="button"
+            >
+              Link Memory
+            </button>
+
+          </section>
+
+
+        </div>
+
+      </div>
+
+
+      <div class="modal-actions">
+
+        <button
+          id="cancelMemoryEditBtn"
+          class="ml-btn secondary"
+          type="button"
+        >
+          Cancel
+        </button>
+
+        <button
+          id="saveMemoryChangesBtn"
+          class="ml-btn"
+          type="button"
+        >
+          Save Changes
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- =========================================================
+       DELETE ACCOUNT MODAL
+       ========================================================= -->
+
+  <div
+    id="deleteModal"
+    class="modal-backdrop hidden"
+    role="dialog"
+    aria-modal="true"
+  >
+
+    <div class="modal">
+
+      <button
+        id="closeDeleteBtn"
+        class="modal-close"
+        type="button"
+        aria-label="Close delete dialog"
+      >
+        ×
+      </button>
+
+      <div class="danger-art">
+        !
+      </div>
+
+      <div class="modal-kicker">
+        PERMANENT ACTION
+      </div>
+
+      <h3>
+        Delete everything?
+      </h3>
+
+      <p>
+        This permanently deletes your account,
+        memories and attached data.
+      </p>
+
+
+      <div class="field">
+
+        <label for="deleteConfirm">
+          Type DELETE to continue
+        </label>
+
+        <input
+          id="deleteConfirm"
+          class="ml-input"
+          autocomplete="off"
+          placeholder="DELETE"
+        >
+
+      </div>
+
+
+      <div class="modal-actions">
+
+        <button
+          id="cancelDeleteBtn"
+          class="ml-btn secondary"
+          type="button"
+        >
+          Cancel
+        </button>
+
+        <button
+          id="confirmDeleteBtn"
+          class="ml-btn danger"
+          type="button"
+        >
+          Delete permanently
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- =========================================================
+       THEMES
+       ========================================================= -->
+
+  <div
+    id="themeModal"
+    class="modal-backdrop hidden"
+    role="dialog"
+    aria-modal="true"
+  >
+
+    <div class="modal theme-modal">
+
+      <button
+        id="closeThemeBtn"
+        class="modal-close"
+        type="button"
+        aria-label="Close themes"
+      >
+        ×
+      </button>
+
+
+      <div class="modal-kicker">
+        PERSONALIZE
+      </div>
+
+      <h3>
+        Pick your atmosphere.
+      </h3>
+
+      <p>
+        Each palette changes the whole memory space.
+      </p>
+
+
+      <div
+        id="themeGrid"
+        class="theme-grid"
+      ></div>
+
+    </div>
+
+  </div>
+
+
+  <!-- =========================================================
+       TOAST
+       ========================================================= -->
+
+  <div
+    id="toast"
+    class="toast"
+    role="status"
+    aria-live="polite"
+  ></div>
+
+
+  <!-- =========================================================
+       SCRIPTS
+       ========================================================= -->
+
+  <script src="Logoutservice.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html> 
