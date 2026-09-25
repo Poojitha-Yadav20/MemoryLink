@@ -32,7 +32,16 @@ if SUPABASE_SERVICE_KEY:
         SUPABASE_SERVICE_KEY
     )
 
-embedding_model = SentenceTransformer("all-MiniLM-L6-v2")
+embedding_model = None
+
+
+def get_embedding_model():
+    global embedding_model
+
+    if embedding_model is None:
+        embedding_model = SentenceTransformer("all-MiniLM-L6-v2")
+
+    return embedding_model
 
 app = FastAPI(title="MemoryLink API")
 
@@ -571,7 +580,7 @@ def create_entry(
 
     try:
         embedding_vector = (
-            embedding_model
+            get_embedding_model()
             .encode(embedding_text)
             .tolist()
         )
@@ -856,7 +865,7 @@ def update_entry(
         )
 
         update_data["embedding"] = (
-            embedding_model
+            get_embedding_model()
             .encode(text_for_embedding)
             .tolist()
         )
@@ -1672,7 +1681,7 @@ async def search_entries(
 
     try:
         query_vector = (
-            embedding_model
+            get_embedding_model()
             .encode(
                 build_search_text(query)
             )
